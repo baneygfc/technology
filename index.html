@@ -42,6 +42,10 @@
   "address": { "@type": "PostalAddress", "addressRegion": "ON", "addressCountry": "CA" },
   "areaServed": { "@type": "AdministrativeArea", "name": "Greater Toronto Area, Ontario, Canada" },
   "knowsLanguage": ["en", "fr", "es"],
+  "sameAs": [
+    "https://www.facebook.com/profile.php?id=100092684942930",
+    "https://x.com/BaneyGFC"
+  ],
   "openingHoursSpecification": {
     "@type": "OpeningHoursSpecification",
     "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
@@ -590,6 +594,14 @@ section.block.alt { background: linear-gradient(180deg, var(--bg) 0%, var(--bg-2
 .site-footer li a:hover { color: var(--cyan); }
 .footer-bottom { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 26px; border-top: 1px solid rgba(255,255,255,0.05); color: var(--dim); font-size: 0.82rem; }
 .footer-bottom .creds-inline { display: flex; gap: 18px; flex-wrap: wrap; }
+.ci-social { padding: 16px 0; border-bottom: 1px solid rgba(255,255,255,0.05); }
+.ci-social .k { font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--dim); font-weight: 600; margin-bottom: 10px; }
+.social-links { display: flex; gap: 12px; }
+.social-links a { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: rgba(0,229,255,0.08); border: 1px solid rgba(0,229,255,0.2); color: var(--cyan); font-size: 1.05rem; text-decoration: none; transition: background 300ms var(--ease), color 300ms var(--ease), border-color 300ms var(--ease), transform 300ms var(--ease); }
+.social-links a:hover, .social-links a:focus-visible { transform: translateY(-2px); color: #fff; }
+.social-links a.social-fb:hover, .social-links a.social-fb:focus-visible { background: #1877F2; border-color: #1877F2; }
+.social-links a.social-x:hover, .social-links a.social-x:focus-visible { background: #000; border-color: rgba(255,255,255,0.4); }
+.footer-social { margin-top: 18px; }
 .footer-bottom .creds-inline i { color: var(--cyan); margin-right: 6px; }
 
 /* Language swap fade */
@@ -854,6 +866,13 @@ section.block.alt { background: linear-gradient(180deg, var(--bg) 0%, var(--bg-2
         <div class="ci ci-wa"><i class="fa-brands fa-whatsapp"></i><div><div class="k">WhatsApp</div><div class="v"><a href="https://wa.me/14167884975" target="_blank" rel="noopener" data-i18n="ci_wa">Message us on WhatsApp</a></div><div class="wa-num">(416) 788-4975</div></div></div>
         <div class="ci"><i class="fa-solid fa-envelope"></i><div><div class="k" data-i18n="ci_email">Email</div><div class="v"><a href="mailto:support@baneygfc.com">support@baneygfc.com</a></div></div></div>
         <div class="ci"><i class="fa-solid fa-location-dot"></i><div><div class="k" data-i18n="ci_loc">Location</div><div class="v" data-i18n="ci_loc_v">Greater Toronto Area, Canada</div></div></div>
+        <div class="ci-social">
+          <div class="k" data-i18n="follow_us">Follow us</div>
+          <div class="social-links">
+            <a class="social-fb" href="https://www.facebook.com/profile.php?id=100092684942930" target="_blank" rel="noopener" aria-label="Baney GFC on Facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a class="social-x" href="https://x.com/BaneyGFC" target="_blank" rel="noopener" aria-label="Baney GFC on X" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
         <div class="hours" data-i18n-html="ci_hours"><strong>Business hours:</strong> Monday – Friday, 9:00 AM – 6:00 PM EST</div>
       </aside>
 
@@ -912,6 +931,10 @@ section.block.alt { background: linear-gradient(180deg, var(--bg) 0%, var(--bg-2
       <div class="footer-brand">
         <div class="wordmark">BANEY <span>GFC</span></div>
         <p data-i18n="footer_tag">Your trusted partner for comprehensive IT networking solutions in the Greater Toronto Area.</p>
+        <div class="social-links footer-social">
+          <a class="social-fb" href="https://www.facebook.com/profile.php?id=100092684942930" target="_blank" rel="noopener" aria-label="Baney GFC on Facebook" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a class="social-x" href="https://x.com/BaneyGFC" target="_blank" rel="noopener" aria-label="Baney GFC on X" title="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
       </div>
       <div>
         <h4 data-i18n="footer_links">Quick Links</h4>
@@ -1031,7 +1054,7 @@ section.block.alt { background: linear-gradient(180deg, var(--bg) 0%, var(--bg-2
       cred3_t: 'Leviton Certified', cred3_d: 'Certified installation adhering to factory-certified cabling and connectivity specifications.',
       contact_eyebrow: 'Get in touch', contact_title: 'Request a Quote',
       contact_sub: 'Ready to transform your IT infrastructure? Tell us about your project and we’ll get back to you promptly.',
-      ci_title: 'Contact Information', ci_phone: 'Phone', ci_email: 'Email', ci_wa: 'Message us on WhatsApp', ci_loc: 'Location', ci_loc_v: 'Greater Toronto Area, Canada',
+      ci_title: 'Contact Information', ci_phone: 'Phone', ci_email: 'Email', ci_wa: 'Message us on WhatsApp', follow_us: 'Follow us', ci_loc: 'Location', ci_loc_v: 'Greater Toronto Area, Canada',
       ci_hours: '<strong>Business hours:</strong> Monday – Friday, 9:00 AM – 6:00 PM EST',
       form_title: 'Tell us about your project',
       f_name: 'Name', f_name_ph: 'Your full name', f_email: 'Email', f_email_ph: 'you@company.com', f_phone: 'Phone Number',
@@ -1085,7 +1108,7 @@ section.block.alt { background: linear-gradient(180deg, var(--bg) 0%, var(--bg-2
       cred3_t: 'Certifiés Leviton', cred3_d: 'Installations certifiées conformes aux spécifications de câblage et de connectivité du fabricant.',
       contact_eyebrow: 'Nous joindre', contact_title: 'Demander une soumission',
       contact_sub: 'Prêt à transformer votre infrastructure TI? Parlez-nous de votre projet et nous vous répondrons rapidement.',
-      ci_title: 'Coordonnées', ci_phone: 'Téléphone', ci_email: 'Courriel', ci_wa: 'Écrivez-nous sur WhatsApp', ci_loc: 'Emplacement', ci_loc_v: 'Région du Grand Toronto, Canada',
+      ci_title: 'Coordonnées', ci_phone: 'Téléphone', ci_email: 'Courriel', ci_wa: 'Écrivez-nous sur WhatsApp', follow_us: 'Suivez-nous', ci_loc: 'Emplacement', ci_loc_v: 'Région du Grand Toronto, Canada',
       ci_hours: '<strong>Heures d’ouverture :</strong> lundi au vendredi, 9 h à 18 h (HNE)',
       form_title: 'Parlez-nous de votre projet',
       f_name: 'Nom', f_name_ph: 'Votre nom complet', f_email: 'Courriel', f_email_ph: 'vous@entreprise.com', f_phone: 'Numéro de téléphone',
@@ -1139,7 +1162,7 @@ section.block.alt { background: linear-gradient(180deg, var(--bg) 0%, var(--bg-2
       cred3_t: 'Certificados Leviton', cred3_d: 'Instalaciones certificadas que cumplen las especificaciones de cableado y conectividad del fabricante.',
       contact_eyebrow: 'Contáctenos', contact_title: 'Solicitar cotización',
       contact_sub: '¿Listo para transformar su infraestructura de TI? Cuéntenos sobre su proyecto y le responderemos a la brevedad.',
-      ci_title: 'Información de contacto', ci_phone: 'Teléfono', ci_email: 'Correo electrónico', ci_wa: 'Escríbanos por WhatsApp', ci_loc: 'Ubicación', ci_loc_v: 'Área del Gran Toronto, Canadá',
+      ci_title: 'Información de contacto', ci_phone: 'Teléfono', ci_email: 'Correo electrónico', ci_wa: 'Escríbanos por WhatsApp', follow_us: 'Síguenos', ci_loc: 'Ubicación', ci_loc_v: 'Área del Gran Toronto, Canadá',
       ci_hours: '<strong>Horario:</strong> lunes a viernes, 9:00 a. m. – 6:00 p. m. (EST)',
       form_title: 'Cuéntenos sobre su proyecto',
       f_name: 'Nombre', f_name_ph: 'Su nombre completo', f_email: 'Correo electrónico', f_email_ph: 'usted@empresa.com', f_phone: 'Número de teléfono',
